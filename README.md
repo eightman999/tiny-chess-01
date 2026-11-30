@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # tiny-chess-01 — a chess engine in 3,895 bytes of Python
 
 [![make.fun tiny-chess-01](https://make.fun/badge/tiny-chess-01.svg)](https://make.fun/bounty/tiny-chess-01)
@@ -34,3 +36,7 @@ compression and its unpacker are counted in the 3,895 bytes.
 The program reads the trial brief at `MAKEFUN_PROMPT_FILE`, talks to the
 env at `MAKEFUN_ENV_URL` (`/game`, `/move`, `/resign`) and exits when every
 game is over. Locally it is graded with the kit's `makefun grade-local`.
+
+---
+
+Support this work: [GitHub Sponsors](https://github.com/sponsors/eightman999)
